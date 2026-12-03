@@ -1,2 +1,1 @@
-# llm-projects
-Hands-on LLM projects: transformer architectures from scratch, parameter-efficient fine-tuning (LoRA/QLoRA), and retrieval-augmented generation (RAG) systems in PyTorch.
+A collection of practical LLM projects built step by step, focusing on understanding and implementing core components rather than only using high-level APIs. Covers transformer architectures, parameter-efficient fine-tuning with LoRA and QLoRA, and RAG pipelines with hybrid retrieval (dense embeddings + BM25) and local inference via Ollama. Each project is self-contained with its own README, requirements, and results.
